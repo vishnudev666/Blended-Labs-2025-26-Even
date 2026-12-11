@@ -98,8 +98,8 @@ Create a simple HTML page and verify that it can be accessed from a web browser 
 ## Output Screenshots (Attach 3)
 
 ### Screenshot 1: VPC and Subnet Details
+"https://github.com/user-attachments/assets/f0fa2eef-f9e2-46c0-a73a-043c4c44931a"`
 
-(Insert Screenshot Here)
 
 ---
 
